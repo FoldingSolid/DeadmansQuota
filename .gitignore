@@ -1,5 +1,5 @@
 # Ignore environment variables and logs
-ToDoList.txt
+to-do-list.txt
 *.lnk
 
 # Ignore dependency and build folders

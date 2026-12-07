@@ -1,6 +1,34 @@
 # Changelog
 
 <details>
+<summary><strong>[1.1.1] - 2026-12-06</strong></summary>
+
+### Updated
+
+- **itolib**: Updated 0.10.1 ⇒ 0.10.2.
+- **Hung to Dry**: Updated 1.16.0 ⇒ 1.17.0.
+- **FacilityMeltdownFork**: 2.7.501 ⇒ 2.7.502.
+
+### Added
+
+- **BloodVFX 1.1.10**: Added improved blood effects and gore for player deaths.
+- **LiminalPools_DecalFix 1.0.0**: Added a fork of LiminalPools which contains fixes to a Unity decail that the original lacks.
+- **BaconFixer 2.3.3**: Added fixes specialized for large mod-packs.
+- **ChuxiaFixes 1.0.7**: Added a collection of fixes.
+
+### Changed
+
+- **Clay Surgeon 1.3.9**: Changes configs to make Barbers less abundant.
+
+### Removed
+
+- **MelaniesVoice 1.8.0**: Removed due to the mod requiring TTS.Monster API Key.
+- **Concentus_Unity 2.2.2.**: Removed dependency of MelaniesVoice.
+- **LiminalPools 1.0.17**: Removed in favour of fork counterpart. Will revert to the original once it has been updated.
+
+</details>
+
+<details>
 <summary><strong>[1.1.0] - 2026-12-05</strong></summary>
 
 ### Updated

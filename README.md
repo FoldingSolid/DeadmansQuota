@@ -1,8 +1,6 @@
-### Version 1.1.0 is here!
-
 # Description
 
-A massive **Lethal Company** mod-pack (180+ dependencies) built around bug fixes, performance, quality-of-life, and new content: cosmetics, emotes, suits, interiors, entities, items, ship upgrades, and custom audio and video.
+A massive **Lethal Company** mod-pack (~200 dependencies) built around bug fixes, performance, quality-of-life, and new content: cosmetics, emotes, suits, interiors, entities, items, ship upgrades, and custom audio and video.
 
 Built for me and my friends. Configs and settings are tailored to our preferences, so it may not suit everyone.
 

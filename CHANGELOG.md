@@ -1,6 +1,35 @@
 # Changelog
 
 <details>
+<summary><strong>[1.1.2] - 2026-12-07</strong></summary>
+
+### Updated
+
+- **BasedSpectateMode**: 1.0.0 ⇒ 1.1.0.
+
+### Added
+
+- **Boom Scraps 2.8.1**: Added 90+ new scrap items.
+- **SpectreLib 1.3.41**: Added library dependency for Boom Scraps.
+- **LethalCompanyPatched 1.2.1**: Reinstated.
+- **TerraMesh 1.2.0**: Added an API dpendency for UniversalRadar.
+- **UniversalRadar 1.2.4**: Added improved and dynamic contour map for every moon.
+- **NeatMenu 1.0.0**: Added a menu mod to organizing all modded menu buttons.
+- **Lunxaras_Menu_Theme**: Added an improved main menu header.
+
+### Changed
+
+- **PiggyVarietyModFixed 1.5.1**: Removed the Revolver and Rifle from the store.
+- **BepInExPack 5.4.2305**: Forgot to disable console. Oopsie.
+- **Emblem 1.6.4**: Changed configs to accomodate the new menu mods.
+
+### Removed
+
+- **LETHALRESONANCEEMBLEM 1.0.1**: Removed and replaced in favour of NeatMenu.
+
+</details>
+
+<details>
 <summary><strong>[1.1.1] - 2026-12-06</strong></summary>
 
 ### Updated

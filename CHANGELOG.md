@@ -1,6 +1,44 @@
 # Changelog
 
 <details>
+<summary><strong>[1.1.3] - 2026-12-17</strong></summary>
+
+### Updated
+
+- **BaconFixer**: 2.3.3 ⇒ 2.3.4.
+- **BloodVFX**: 1.1.10 ⇒ 1.1.11.
+- **Hung to Dry**: 1.17.0 ⇒ 1.21.1.
+- **MelanieMelicious Utility Furniture Pack**: 2.0.6 ⇒ 2.1.1.
+- **MonoDetour**: 0.7.1900 ⇒ 0.7.1901.
+- **MonoDetour BepInEx 5**: 0.7.1900 ⇒ 0.7.1901.
+- **NicheTweaks**: 0.5.8 ⇒ 1.0.0.
+- **SpectreLib**: 1.3.41 ⇒ 1.4.0.
+
+### Added
+
+- **Lategame Upgrades 3.14.3**: Added upgrades you can purchase through the ship’s terminal.
+- **LethalHands 23.0.2**: Added the ability to punch enemies and knock clinging creatures off yourself.
+- **SCP999 2.4.0**: Added SCP-999, a friendly slime that heals players and eats candy.
+- **SCP1507 1.1.5**: Added SCP-1507, a flock of plastic lawn flamingos that chase players when their leader gets angry.
+- **HeavyItemSCPs 2.0.0**: Added four anomalous items with their own effects and dangers (SCP-427, SCP-178, SCP-323 and SCP-513).
+- **SCP Suits 1.1.0**: Added three suits inspired by the SCP Foundation (D-Class, Security and Containment).
+- **LethalEmotesAPI 1.18.0**: Added as a dependency for LethalHands.
+- **PSCPLibrary 0.1.1**: Added as a dependency for SCP999 and HeavyItemSCPs.
+- **SnowyLib 1.30.1**: Added as a dependency for SCP999 and HeavyItemSCPs.
+
+### Changed
+
+- **BepInExPack 5.4.2305**: Re-enabled the console window at launch.
+- **Emblem 1.6.4**: Disabled the `Radiant Taper` and `Glitchy Logo` effects on the main menu.
+- **LoadingScreen 1.1.4**: Changed the loading screen text and progress bar from orange (`#FF8200`) to red (`#FF0000`).
+
+### Removed
+
+- **SCP Foundation Suit 1.1.0**: Replaced the standalone guard suit with the three suits from SCP Suits.
+
+</details>
+
+<details>
 <summary><strong>[1.1.2] - 2026-12-07</strong></summary>
 
 ### Updated

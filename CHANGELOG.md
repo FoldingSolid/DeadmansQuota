@@ -1,6 +1,16 @@
 # Changelog
 
 <details>
+<summary><strong>[1.1.4] - 2026-12-17</strong></summary>
+
+### Updated
+
+- **SpectreLib**: 1.4.0 ⇒ 1.4.1
+- **Boom Scraps**: 2.8.1 ⇒ 2.8.2
+
+</details>
+
+<details>
 <summary><strong>[1.1.3] - 2026-12-17</strong></summary>
 
 ### Updated
